@@ -1,0 +1,1 @@
+If a user is deleted then the `user_id` information that is stored in the key entry tables will be set to `NULL`. Each record also contains a `signature` field for compatibility with Climsoft Desktop. The `signature` field will retain the username that was used to submit the last record.
